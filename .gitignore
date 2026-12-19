@@ -1,0 +1,7 @@
+# sam-bailey-builds-io80 local ignores (8870c9)
+node_modules/
+dist/
+*.tsbuildinfo
+.env.local
+.turbo/
+coverage/
